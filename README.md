@@ -1,5 +1,5 @@
 # TIDELINE Rescue
-Original fictional coastal strategy game prototype. Every route. Every life.
+Original fictional coastal strategy game prototype, Illustrated Edition (V2). Every route. Every life.
 
 Open index.html in a modern browser, or serve the folder with a static server (`python -m http.server 8000`). It runs locally and on GitHub Pages with no APIs, accounts, keys, downloads, paid services, or third-party runtime dependencies.
 
@@ -13,7 +13,7 @@ Complete all rescues or maximize the protected residents and priority score befo
 ## Files
 - index.html: interface.
 - engine.js: scenario data, deterministic route finding, state transitions, scoring.
-- app.js: accessible DOM controls, original isometric SVG art, event feedback, local bests, original synthesized SFX.
+- app.js: accessible DOM controls, original detailed isometric SVG illustration, varied architectural landmarks, foliage, dock structures, shaded vehicles and animated route dispatch, event feedback, local bests, original synthesized SFX.
 - style.css: responsive interface and visual animation.
 - Tideline_Rescue.html: portable, self-contained build identical to split source.
 - LICENSE: MIT license, copyright Muhammad Afandi (2026).
